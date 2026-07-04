@@ -1,0 +1,32 @@
+import { BsCart2 } from "react-icons/bs"
+import { CiSearch } from "react-icons/ci"
+
+const NavBar = ()=>{
+
+    return(
+     <nav className="w-full h-fit flex justify-between items-center px-30 py-5 border-b border-b-[rgba(0,0,0,0.3)]">
+        <a className="relative text-4xl font-semibold text-slate-700" href="/"><span className="text-green-600">go</span>cart<span className="text-green-600 text-5xl leading-0">.</span><p className="absolute text-xs font-semibold -top-1 -right-8 px-3 p-0.5 rounded-full flex items-center gap-2 text-white bg-green-500">plus</p></a>
+       
+<div className="flex justify-center gap-10">
+<ul className="flex gap-5 text-xl text-gray-700">
+            <li>Home</li>
+            <li>Shop</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+        <form action="" className="flex gap-2 justify-center items-center px-4 py-2 bg-[#f9f3f4] rounded-3xl">
+            <CiSearch />
+            <input type="search" placeholder="search product ..." className="outline-0" />
+        </form>
+        <div className="cart flex relative text-gray-600 text-[16px">
+            <BsCart2 />
+            <span className="absolute bottom-8 right-6 text-sm ">0</span>
+            <p>Cart</p>
+        </div>
+        <button className="bg-[#615fff] hover:bg-[#4f39f6] text-white px-6 py-2 rounded-3xl" >Login</button>
+</div>        
+     </nav>
+    )
+}
+
+export default NavBar

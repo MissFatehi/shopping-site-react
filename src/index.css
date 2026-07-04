@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+
+body{
+    /* width: 100vw; */
+    height: 100vh;
+    font-family: "Outfit", sans-serif;
+}
+
+#root{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+
+ @keyframes moveLeft {
+  0% { transform: translateX(0); }   /* Starts off-screen right */
+  100% { transform: translateX(-50%); } /* Ends off-screen left */
+}
+
+
+.btn-move{
+     animation: moveLeft 25s linear infinite;
+}
+
+.btn-move:hover{
+    animation-play-state: paused;
+}
