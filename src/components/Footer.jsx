@@ -18,13 +18,16 @@ const Footer = ()=>{
         </div>
         </div>
 
-        <table className="w-[45%] leading-8 mb-2">
-            <tr className="text-left">
+        <table className="w-[45%] leading-8 mb-2 border-collapse">
+            <thead className="text-left">
+                <tr>
                 <th>PRODUCTS</th>
                 <th>WEBSITE?</th>
                 <th>CONTACT</th>
-            </tr>
-            <tr>
+                </tr>
+            </thead>
+            <tbody>
+                   <tr>
                 <td><a href="">Earphones</a></td>
                 <td><a href="">Home</a></td>
                 <td><a href="">+1-212-456-7890</a></td>
@@ -43,7 +46,7 @@ const Footer = ()=>{
                 <td><a href="">Laptops</a></td>
                 <td><a href="">Create Your Store</a></td>
             </tr>
-
+            </tbody>
         </table>
     </div>
     <p className="w-full border-t py-2">Copyright 2025 © gocart All Right Reserved.</p>

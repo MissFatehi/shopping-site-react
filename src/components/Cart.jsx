@@ -6,24 +6,24 @@ const Cart = () => {
     <>
       <div>Your Cart Is Empty</div>
 
-      <div className="w-full flex justify-between">
-        <section className="w-[70%]">
-          <h2 className="font-bold">LatestProducts</h2>
-          <p className="text-[14px]">
-            Showing 4 of 12 products &nbsp; &nbsp; &nbsp;
+      <div className="w-full flex justify-between p-10">
+        <section className="w-[70%] flex flex-col gap-5">
+          <h2 className="font-bold text-3xl">My Cart</h2>
+          <p className="text-[16px]">
+            items in your cart &nbsp; &nbsp; &nbsp;
             <span className="text-green-600">
-              <a href="">View more</a>
+              <a href="">Add more</a>
             </span>
           </p>
           <div>
-            <table>
-              <tr>
+            <table className="w-full table-fixed caption-top ">
+              <tr className="">
                 <th>Product</th>
                 <th>Quantity</th>
                 <th>Total Price</th>
                 <th>Remove</th>
               </tr>
-              <tr>
+              <tr className="w-full">
                 <td className="flex">
                   <img src="" alt="" />
                   <p className="flex flex-col">
@@ -32,7 +32,7 @@ const Cart = () => {
                     <span></span>
                   </p>
                 </td>
-                <td>
+                <td className="w-fit border p-2 flex justify-center gap-5 ">
                   <button>-</button>
                   <span>1</span>
                   <button>+</button>
@@ -46,9 +46,9 @@ const Cart = () => {
           </div>
         </section>
 
-        <section className="w-[30%]">
+        <section className="w-[30%] h-100 p-5 border border-gray-500 bg-[#f3f1f2]">
             <h2 className="font-bold">Payment Summary</h2>
-            <form action="" className="bg-[#fcf9fa] flex flex-col gap-5">
+            <form action="" className=" flex flex-col gap-10">
                 <div>
                   <label htmlFor="paymentMethod">Payment Method</label>
                 <radiobutton/>
