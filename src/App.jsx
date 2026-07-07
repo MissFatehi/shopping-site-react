@@ -13,27 +13,12 @@ import { CgLayoutGrid } from "react-icons/cg"
 
 const App = ()=>{
 
-  const URL = "https://api.escuelajs.co/api/v1/products?categoryId=2";
-
-  const [data, setData] = useState([]); // ۱. ایجاد state برای نگهداری داده‌ها
-  const [loading, setLoading] = useState(true);
-useEffect(()=>{
- const fetchData = async () => {
-
-      try {
-        const response = await fetch(URL);
-        const result = await response.json();
-        console.log(result);
-        setData(result); // ۳. با تغییر state، جدول به صورت خودکار رندر می‌شود
-        setLoading(false);
-        
-      } catch (error) {
-        console.error("Error fetching data:", error);
-      }
-    };
-
-    fetchData();
-},[])
+  
+  const fetchProducts = useProductStore((state)=> state.fetchProducts);
+   const products = useProductStore((state)=> state.products);
+ useEffect(()=>{
+    fetchProducts();
+  },[fetchProducts])
 
   return(
     <>
@@ -41,8 +26,8 @@ useEffect(()=>{
      <main className="w-[85%] flex flex-col items-center">
              <Banner/>
              <AnimatedBar/>
-             <LatestProducts/>
-             <BestSelling/>
+             <LatestProducts />
+             <BestSelling />
              <Specifications/>
              <Join/>
      </main>

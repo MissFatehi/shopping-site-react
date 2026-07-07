@@ -29,8 +29,9 @@ const words = [
 
     return(
         <section className="btn-move flex justify-center gap-5 overflow-hidden">
-            {words.map((word)=>
+            {words.map((word,index)=>{
                 <button key={word} className=" text-[14px] text-gray-700 bg-[#eae8ed] hover:bg-[#88909e] hover:text-white rounded-md px-4">{word}</button>
+            }
             )}
         </section>
     )
