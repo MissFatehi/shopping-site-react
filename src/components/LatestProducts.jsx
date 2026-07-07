@@ -9,9 +9,10 @@ const LatestProducts=({})=>{
     return(
         <div className="w-full py-20 text-center">
         <h2 className="font-bold">LatestProducts</h2>
-        <p className="text-[14px]">Showing 4 of 12 products &nbsp; &nbsp; &nbsp;<span className="text-green-600"><a href="">View more</a></span></p>
-         <section className="latestProducts w-full flex justify-between">
-         {products.map((product)=>{
+        <p className="text-[14px] mb-10">Showing 4 of 12 products &nbsp; &nbsp; &nbsp;<span className="text-green-600"><a href="">View more</a></span></p>
+         <section className="latestProducts w-full flex justify-center gap-10">
+         {products.map((product,index)=>{
+            if(index<=3)
        return <ProductCard
         key={product.id}
          {...product}

@@ -1,10 +1,12 @@
+import { Link } from "react-router";
 
 const ProductCard=({id,title,images,price})=>{
 
     return(
-     <section className="w-62 h-80 flex flex-col justify-between rounded-md overflow-hidden">
+        <Link to={`/products/${id}`}>
+        <section className="w-62 h-80 flex flex-col justify-between rounded-md overflow-hidden">
         <div className="w-full h-[85%] flex justify-center items-center bg-[#f1ecec] rounded-md ">
-            <img src={images[0]} alt={title} className="w-1/2 h-1/2"/>
+            <img src={images[0]} alt={title} className="w-full h-full"/>
             </div>
             <div className="w-full">
                 <p className="flex justify-between">
@@ -15,6 +17,8 @@ const ProductCard=({id,title,images,price})=>{
             </div>
 
      </section>
+        </Link>
+     
     )
 }
 export default ProductCard;

@@ -28,7 +28,7 @@ const Footer = ()=>{
             </thead>
             <tbody>
                    <tr>
-                <td><a href="">Earphones</a></td>
+                <td><a href="#">Earphones</a></td>
                 <td><a href="">Home</a></td>
                 <td><a href="">+1-212-456-7890</a></td>
             </tr>          

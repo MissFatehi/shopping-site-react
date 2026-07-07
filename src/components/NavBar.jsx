@@ -1,5 +1,6 @@
 import { BsCart2 } from "react-icons/bs"
 import { CiSearch } from "react-icons/ci"
+import { Link } from "react-router"
 
 const NavBar = ()=>{
 
@@ -9,10 +10,10 @@ const NavBar = ()=>{
        
 <div className="flex justify-center gap-10">
 <ul className="flex gap-5 text-xl text-gray-700">
-            <li>Home</li>
-            <li>Shop</li>
-            <li>About</li>
-            <li>Contact</li>
+            <li><Link to="/">Home</Link></li>    
+            <li><Link to="/products" >Shop</Link></li>
+            <li><Link to="/">About</Link></li>
+            <li><Link to="/">Contact</Link></li>
         </ul>
         <form action="" className="flex gap-2 justify-center items-center px-4 py-2 bg-[#f9f3f4] rounded-3xl">
             <CiSearch />

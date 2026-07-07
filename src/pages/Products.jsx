@@ -4,11 +4,7 @@ import useProductStore from "../store/productStore";
 
 const Products = () => {
 
-  const fetchProducts = useProductStore((state)=> state.fetchProducts);
   const products = useProductStore((state)=> state.products);
- useEffect(()=>{
-    fetchProducts();
-  },[fetchProducts]);
 
   return (
     <>
