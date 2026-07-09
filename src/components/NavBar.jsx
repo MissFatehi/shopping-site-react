@@ -1,8 +1,14 @@
 import { BsCart2 } from "react-icons/bs"
 import { CiSearch } from "react-icons/ci"
 import { Link } from "react-router"
+import { useCartStore } from "../store/cartStore"
 
 const NavBar = ()=>{
+
+    const {cart} = useCartStore();
+    const totalItems = cart.reduce(
+        (total,item)=> total + item.quantity,0
+    )
 
     return(
      <nav className="w-full h-fit flex justify-between items-center px-30 py-5 border-b border-b-[rgba(0,0,0,0.3)]">
@@ -22,7 +28,7 @@ const NavBar = ()=>{
         <Link to="/cart">
         <div className="cart flex relative text-gray-600 text-[16px">
             <BsCart2 />
-            <span className="absolute bottom-8 right-6 text-sm ">0</span>
+            <span className="absolute bottom-5 right-6 text-sm bg-green-700 text-white p-1 rounded-full">{totalItems}</span>
             <p>Cart</p>
         </div>
         </Link>
