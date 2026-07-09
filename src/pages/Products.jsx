@@ -8,7 +8,8 @@ const Products = () => {
 
   return (
     <>
-      <p>All Products</p>
+      <p className="text-3xl mb-10">All Products</p>
+    
       <section className="grid grid-cols-4 gap-10">
        {products.map((product)=>{
        return <ProductCard
@@ -17,6 +18,8 @@ const Products = () => {
           />
        })}
       </section>
+
+      
     </>
   );
 };

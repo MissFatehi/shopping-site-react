@@ -2,7 +2,7 @@
 
  export const getProducts = async () => {
       try {
-        const response = await fetch(`${BASE_URL}/products?categoryId=14`);
+        const response = await fetch(`${BASE_URL}/products`);
         const result = await response.json();
         return result // ۳. با تغییر state، جدول به صورت خودکار رندر می‌شود
       } catch (error) {

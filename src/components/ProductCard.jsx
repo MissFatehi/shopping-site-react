@@ -1,6 +1,8 @@
-import { Link } from "react-router";
+import { Link, useParams } from "react-router";
 
 const ProductCard=({id,title,images,price})=>{
+
+    
 
     return(
         <Link to={`/products/${id}`}>

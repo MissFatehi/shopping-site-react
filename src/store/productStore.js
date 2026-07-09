@@ -4,7 +4,7 @@ import {getProducts,getProduct} from '../api/productApi'
 const useProductStore = create((set)=>({
     //my states
 products:[],
-product:{},
+product:null,
 loading: false,
 error:null,
 
